@@ -105,7 +105,7 @@ export default function Home() {
             {/* Left: Paragraph with bold highlights */}
             <div className="lg:col-span-7">
               <p className="text-base sm:text-lg md:text-xl text-[#A9B8D6] font-inter leading-relaxed font-light m-0">
-                Growth-stage companies answer to <strong className="text-white font-semibold">the same regulators and investors</strong> as large enterprises, but without the IT, compliance and finance departments behind them. Matic Global Solutions fills that gap with <strong className="text-transparent bg-clip-text bg-gradient-to-r from-ice-cyan via-[#7FD6FF] to-diamond-blue font-semibold">AI-first technology, compliance know-how and financial expertise</strong>, delivered by one team.
+                Growth-stage companies answer to <strong className="text-white font-semibold">the same regulators and investors</strong> as large enterprises, but without the IT, compliance and finance departments behind them. Clufotech Pvt Ltd fills that gap with <strong className="text-transparent bg-clip-text bg-gradient-to-r from-ice-cyan via-[#7FD6FF] to-diamond-blue font-semibold">AI-first technology, compliance know-how and financial expertise</strong>, delivered by one team.
               </p>
             </div>
 
@@ -148,7 +148,7 @@ export default function Home() {
       <ERPPlatformsSection />
 
       {/* =========================================================================
-          7. WHY MATIC (WHY CHOOSE US)
+          7. WHY CLUFOTECH (WHY CHOOSE US)
           ========================================================================= */}
       <WhyMaticSection />
 

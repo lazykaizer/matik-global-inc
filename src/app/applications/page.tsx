@@ -14,19 +14,19 @@ export const metadata: Metadata = {
     'Legacy Modernization',
     'DevSecOps',
     'Regulated Software Development',
-    'Matic Global Solutions'
+    'Clufotech Pvt Ltd'
   ],
   openGraph: {
-    title: 'Application Development | Matic Global Solutions Inc',
+    title: 'Application Development | Clufotech Pvt Ltd',
     description: 'Software your team can ship, and your auditor can trust. Custom web, mobile, and cloud-native software engineering.',
-    url: 'https://www.maticglobal.com/applications',
+    url: 'https://www.clufotech.com/applications',
     siteName: siteConfig.name,
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Application Development | Matic Global Solutions Inc',
+    title: 'Application Development | Clufotech Pvt Ltd',
     description: 'Software your team can ship, and your auditor can trust. High-assurance software engineering.',
   }
 };
@@ -39,7 +39,7 @@ export default function ApplicationsPage() {
     provider: {
       '@type': 'Organization',
       name: siteConfig.name,
-      url: 'https://www.maticglobal.com'
+      url: 'https://www.clufotech.com'
     },
     areaServed: 'Global',
     description: 'Custom web, mobile, API, and legacy modernization solutions engineered for high performance, compliance, and cloud scale.',

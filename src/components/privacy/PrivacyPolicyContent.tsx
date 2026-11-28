@@ -146,7 +146,7 @@ export function PrivacyPolicyContent() {
                   </button>
                 ) : (
                   <a
-                    href={block.button.href || 'mailto:privacy@maticglobals.com'}
+                    href={block.button.href || 'mailto:privacy@clufotech.com'}
                     className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full font-display text-xs sm:text-sm font-bold text-[#050B1A] bg-gradient-to-r from-diamond-blue via-ice-cyan to-[#bfe8ff] shadow-[0_0_20px_rgba(122,209,250,0.35)] hover:shadow-[0_0_28px_rgba(122,209,250,0.6)] hover:-translate-y-0.5 transition-all cursor-pointer"
                   >
                     <Mail className="w-4 h-4" />

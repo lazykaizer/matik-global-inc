@@ -14,19 +14,19 @@ export const metadata: Metadata = {
     'Fractional CFO Advisory',
     'Month-End Close Optimization',
     'Internal Controls and Audit Readiness',
-    'Matic Global Solutions'
+    'Clufotech Pvt Ltd'
   ],
   openGraph: {
-    title: 'Accounting & Taxation Services | Matic Global Solutions Inc',
+    title: 'Accounting & Taxation Services | Clufotech Pvt Ltd',
     description: 'Finance that keeps pace with growth. Accounting, financial reporting, and CFO-level advisory for growth-stage enterprises.',
-    url: 'https://www.maticglobal.com/accountingtax',
+    url: 'https://www.clufotech.com/accountingtax',
     siteName: siteConfig.name,
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Accounting & Taxation Services | Matic Global Solutions Inc',
+    title: 'Accounting & Taxation Services | Clufotech Pvt Ltd',
     description: 'Finance that keeps pace with growth. Institutional financial operations and advisory.',
   }
 };
@@ -39,7 +39,7 @@ export default function AccountingTaxPage() {
     provider: {
       '@type': 'Organization',
       name: siteConfig.name,
-      url: 'https://www.maticglobal.com'
+      url: 'https://www.clufotech.com'
     },
     areaServed: 'Global',
     description: 'Accounting operations, financial reporting, corporate tax readiness, cash flow forecasting, and CFO advisory services engineered for high-growth and regulated enterprises.',

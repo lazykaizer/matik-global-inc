@@ -216,7 +216,7 @@ export function AIMLContent() {
             onPrimary={() => setIsAssessmentOpen(true)}
             secondaryCta=""
             proof={{ before: 'Trusted by', value: 'Life Sciences & Regulated', after: 'enterprises' }}
-            sculptureLabel="MATIC · AI 3D"
+            sculptureLabel="CLUFOTECH · AI 3D"
             sculptureHint="Click to change shape · Drag to rotate"
           />
         </div>

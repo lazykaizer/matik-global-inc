@@ -14,19 +14,19 @@ export const metadata: Metadata = {
     'MLOps Production Engineering',
     'Data Engineering Pipelines',
     'AI Governance and Responsible AI',
-    'Matic Global Solutions'
+    'Clufotech Pvt Ltd'
   ],
   openGraph: {
-    title: 'AI & Machine Learning Services | Matic Global Solutions Inc',
+    title: 'AI & Machine Learning Services | Clufotech Pvt Ltd',
     description: 'AI that makes it past the pilot. Production-grade models, high-governance data engineering, and enterprise MLOps.',
-    url: 'https://www.maticglobal.com/aiml',
+    url: 'https://www.clufotech.com/aiml',
     siteName: siteConfig.name,
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI & Machine Learning Services | Matic Global Solutions Inc',
+    title: 'AI & Machine Learning Services | Clufotech Pvt Ltd',
     description: 'AI that makes it past the pilot. We take models from idea to enterprise production.',
   }
 };
@@ -39,7 +39,7 @@ export default function AIMLPage() {
     provider: {
       '@type': 'Organization',
       name: siteConfig.name,
-      url: 'https://www.maticglobal.com'
+      url: 'https://www.clufotech.com'
     },
     areaServed: 'Global',
     description: 'End-to-end artificial intelligence and machine learning consulting: strategy, data engineering, model development, LLM fine-tuning, MLOps, and responsible AI governance.',

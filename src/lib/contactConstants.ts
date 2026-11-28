@@ -2,14 +2,14 @@ import { WORLD_COUNTRIES } from './countriesData';
 
 /**
  * Contact Page Copy and Configuration Constants
- * Matic Global Solutions Inc
+ * Clufotech Pvt Ltd
  */
 
 export const CONTACT_CONSTANTS = {
   company: {
-    name: 'Matic Global Solutions Inc',
-    fullName: 'Matic Global Solutions Inc',
-    identity: 'MATIC-CORP-2026',
+    name: 'Clufotech Pvt Ltd',
+    fullName: 'Clufotech Pvt Ltd',
+    identity: 'CLUFOTECH-CORP-2026',
   },
   placeholders: {
     email: '[email address]',

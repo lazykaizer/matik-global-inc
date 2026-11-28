@@ -588,7 +588,7 @@ export function ERPContent() {
         </section>
 
         {/* =========================================================================
-            6. WHY MATIC FOR ERP (Home-Page-Aligned 3-Column Grid with Custom Image)
+            6. WHY CLUFOTECH FOR ERP (Home-Page-Aligned 3-Column Grid with Custom Image)
             ========================================================================= */}
         <section className="w-full relative py-8 sm:py-12" id="why-matic-erp">
           {/* Decorative Background Accents */}
@@ -610,7 +610,7 @@ export function ERPContent() {
 
             {/* Heading */}
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-space text-white tracking-tight">
-              Why Matic for <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7FD6FF] to-[#3D8BFF]">ERP</span>
+              Why Clufotech for <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7FD6FF] to-[#3D8BFF]">ERP</span>
             </h2>
 
             {/* Subtitle */}
@@ -689,7 +689,7 @@ export function ERPContent() {
               <div className="relative w-full h-[470px] xl:h-[510px] rounded-2xl overflow-hidden border border-[#7FD6FF]/35 shadow-[0_0_30px_rgba(61,139,255,0.25)] group isolate">
                 <Image
                   src="/images/why_matic_erp.jpg"
-                  alt="Matic Global Solutions Enterprise ERP Architecture and Advisory Team"
+                  alt="Clufotech Pvt Ltd Enterprise ERP Architecture and Advisory Team"
                   fill
                   priority={false}
                   sizes="(max-width: 1024px) 100vw, 33vw"
@@ -779,7 +779,7 @@ export function ERPContent() {
             <div className="relative w-full h-[360px] sm:h-[420px] rounded-2xl overflow-hidden border border-[#7FD6FF]/35 shadow-[0_0_30px_rgba(61,139,255,0.25)] group isolate">
               <Image
                 src="/images/why_matic_erp.jpg"
-                alt="Matic Global Solutions Enterprise ERP Architecture and Advisory Team"
+                alt="Clufotech Pvt Ltd Enterprise ERP Architecture and Advisory Team"
                 fill
                 priority={false}
                 sizes="100vw"

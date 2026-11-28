@@ -176,7 +176,7 @@ export async function POST(request: NextRequest) {
     const honeypot = formData.get('honeypot');
     if (honeypot && typeof honeypot === 'string' && honeypot.length > 0) {
       // Silently discard spam without leaking hints
-      return NextResponse.json({ success: true, referenceId: 'MGS-SPAM-PREVENTED' });
+      return NextResponse.json({ success: true, referenceId: 'CPL-SPAM-PREVENTED' });
     }
 
     // 3. Time-to-submit check (bot trap: if filled in under 2 seconds)
@@ -185,7 +185,7 @@ export async function POST(request: NextRequest) {
       const submitTimestamp = parseInt(submitTimestampStr, 10);
       const elapsedMs = Date.now() - submitTimestamp;
       if (elapsedMs < 1800) {
-        return NextResponse.json({ success: true, referenceId: 'MGS-SPAM-PREVENTED' });
+        return NextResponse.json({ success: true, referenceId: 'CPL-SPAM-PREVENTED' });
       }
     }
 

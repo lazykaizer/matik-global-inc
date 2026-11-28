@@ -66,7 +66,7 @@ export function OurCompanyContent() {
           </h1>
 
           <p className="text-muted-text text-base sm:text-lg lg:text-xl max-w-2xl leading-relaxed font-light">
-            Matic Global Solutions is an AI-first technology, compliance and finance partner for life sciences and growth-stage companies in regulated industries.
+            Clufotech Pvt Ltd is an AI-first technology, compliance and finance partner for life sciences and growth-stage companies in regulated industries.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-3">
@@ -109,7 +109,7 @@ export function OurCompanyContent() {
                   Growth-stage companies deal with the same operational, regulatory and technology demands as large enterprises, without the same teams or budgets behind them.
                 </p>
                 <p className="text-muted-text text-base sm:text-lg leading-relaxed">
-                  Matic Global Solutions was founded to close that gap, combining deep regulatory knowledge with AI-native technology for founders and leadership teams who need results quickly.
+                  Clufotech Pvt Ltd was founded to close that gap, combining deep regulatory knowledge with AI-native technology for founders and leadership teams who need results quickly.
                 </p>
               </div>
             </div>

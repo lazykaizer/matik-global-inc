@@ -145,7 +145,7 @@ export function WhyMaticSection() {
               transition={{ duration: 0.5 }}
               className="text-3xl sm:text-4xl lg:text-5xl font-bold font-space text-white tracking-tight"
             >
-              Why <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7FD6FF] to-[#3D8BFF]">Matic</span>
+              Why <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7FD6FF] to-[#3D8BFF]">Clufotech</span>
             </motion.h2>
 
             {/* Intro Paragraph */}

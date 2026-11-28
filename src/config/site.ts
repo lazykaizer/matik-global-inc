@@ -1,8 +1,8 @@
 export const siteConfig = {
-  name: "Matic Global Solutions Inc",
-  shortName: "MATIC",
-  tagline: "GLOBAL SOLUTIONS INC",
-  contactEmail: "info@example.com",
+  name: "Clufotech Pvt Ltd",
+  shortName: "CLUFOTECH",
+  tagline: "PVT LTD",
+  contactEmail: "info@clufotech.com",
   contactPhone: "+1 (000) 000-0000",
   socialLinks: {
     facebook: "https://facebook.com",

@@ -1,6 +1,6 @@
 /**
  * Privacy Policy Content Architecture
- * Centralized legal copy for Matic Global Solutions Inc.
+ * Centralized legal copy for Clufotech Pvt Ltd.
  * Edit this file to modify wording without changing UI components.
  */
 
@@ -54,7 +54,7 @@ export const PRIVACY_POLICY_HERO = {
     { label: 'Last updated', value: '[[Date]]' },
     { label: 'Effective', value: '[[Date]]' },
   ],
-  intro: 'How Matic Global Solutions Inc. collects, uses and protects personal information, and the choices you have.',
+  intro: 'How Clufotech Pvt Ltd collects, uses and protects personal information, and the choices you have.',
 };
 
 export const SHORT_VERSION_DATA: {
@@ -85,7 +85,7 @@ export const SHORT_VERSION_DATA: {
     {
       id: 'questions',
       title: 'Questions',
-      description: 'Write to privacy@maticglobals.com.',
+      description: 'Write to privacy@clufotech.com.',
     },
   ],
   note: 'This summary is for convenience and does not replace the full policy below.',
@@ -100,7 +100,7 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
     blocks: [
       {
         type: 'paragraph',
-        text: 'Matic Global Solutions Inc. and its affiliates ("Matic Global", "we", "us") provide AI and ML, ERP, application development, compliance, and accounting and taxation services. We operate from the United States and India.',
+        text: 'Clufotech Pvt Ltd and its affiliates ("Clufotech", "we", "us") provide AI and ML, ERP, application development, compliance, and accounting and taxation services. We operate from the United States and India.',
       },
       {
         type: 'paragraph',
@@ -209,7 +209,7 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
         type: 'callout',
         callout: {
           title: 'Calls and text messages',
-          text: 'We contact you about your enquiry by email, phone or text. We make marketing calls or send marketing texts, or use automated dialing, only where you have given any consent the law requires. You can opt out at any time, for example by replying STOP or emailing privacy@maticglobals.com. Message and data rates may apply. [[Confirm this wording with counsel.]]',
+          text: 'We contact you about your enquiry by email, phone or text. We make marketing calls or send marketing texts, or use automated dialing, only where you have given any consent the law requires. You can opt out at any time, for example by replying STOP or emailing privacy@clufotech.com. Message and data rates may apply. [[Confirm this wording with counsel.]]',
         },
       },
       {
@@ -232,7 +232,7 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
       {
         type: 'list',
         items: [
-          'Affiliates: Other companies in the Matic Global group, for the purposes in this policy.',
+          'Affiliates: Other companies in the Clufotech Pvt Ltd group, for the purposes in this policy.',
           'Service providers: Companies that act on our behalf, such as providers of hosting, data storage, analytics, email and messaging, customer relationship management, recruiting and applicant tracking, scheduling, payments and events. They may use the data only to provide services to us, under contract.',
           'Business partners: Partners we work with on joint offerings or projects, with your consent where the law requires it.',
           'Professional advisers: Lawyers, auditors, bankers and insurers who advise us.',
@@ -242,7 +242,7 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
       },
       {
         type: 'paragraph',
-        text: '[[Confirm: Matic Global does not sell personal information for money and does not share it for cross-context behavioral advertising. Review this statement together with the marketing cookies described below.]]',
+        text: '[[Confirm: Clufotech Pvt Ltd does not sell personal information for money and does not share it for cross-context behavioral advertising. Review this statement together with the marketing cookies described below.]]',
       },
     ],
   },
@@ -378,7 +378,7 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
       },
       {
         type: 'paragraph',
-        text: 'No website or system is completely secure, and we cannot guarantee absolute security. If you suspect misuse of your information, or think your interaction with us is no longer secure, email privacy@maticglobals.com right away. Where the law requires, we notify affected individuals and regulators of a data breach.',
+        text: 'No website or system is completely secure, and we cannot guarantee absolute security. If you suspect misuse of your information, or think your interaction with us is no longer secure, email privacy@clufotech.com right away. Where the law requires, we notify affected individuals and regulators of a data breach.',
       },
     ],
   },
@@ -409,7 +409,7 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
           {
             id: 'eea-uk',
             label: 'EEA, UK and similar',
-            content: 'If the GDPR or UK GDPR applies to you, Matic Global Solutions Inc. is the controller of the personal information described in this policy. [[Confirm any EU or UK representative requirement.]] You can exercise the rights above and complain to your local supervisory authority.',
+            content: 'If the GDPR or UK GDPR applies to you, Clufotech Pvt Ltd is the controller of the personal information described in this policy. [[Confirm any EU or UK representative requirement.]] You can exercise the rights above and complain to your local supervisory authority.',
           },
           {
             id: 'us-states',
@@ -426,7 +426,7 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
       {
         type: 'paragraph',
         subtitle: 'How to make a request',
-        text: 'Email privacy@maticglobals.com or write to the address in section 14. Include your name, email address, the country or state where you live and what you are asking for. We may ask for details to confirm your identity. We respond within the time allowed by applicable law. Some information may be exempt from a request, for example where we must keep it to comply with law or to establish or defend legal claims, and we will explain if that applies.',
+        text: 'Email privacy@clufotech.com or write to the address in section 14. Include your name, email address, the country or state where you live and what you are asking for. We may ask for details to confirm your identity. We respond within the time allowed by applicable law. Some information may be exempt from a request, for example where we must keep it to comply with law or to establish or defend legal claims, and we will explain if that applies.',
       },
       {
         type: 'paragraph',
@@ -449,7 +449,7 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
     blocks: [
       {
         type: 'paragraph',
-        text: 'The Sites are not directed to children, and we do not knowingly collect personal information from anyone under 18. [[Confirm the age threshold with counsel.]] If you believe a child has given us personal information, email privacy@maticglobals.com and we will take steps to delete it.',
+        text: 'The Sites are not directed to children, and we do not knowingly collect personal information from anyone under 18. [[Confirm the age threshold with counsel.]] If you believe a child has given us personal information, email privacy@clufotech.com and we will take steps to delete it.',
       },
     ],
   },
@@ -494,8 +494,8 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
         type: 'cardGrid',
         cards: [
           {
-            title: 'Privacy Office, Matic Global Solutions Inc.',
-            description: '254 Chapman Rd, Ste 208 #26802, Newark, Delaware 19702, United States\nEmail: privacy@maticglobals.com\nIndia office and Grievance Officer: [[Name, address, email]]',
+            title: 'Privacy Office, Clufotech Pvt Ltd',
+            description: '254 Chapman Rd, Ste 208 #26802, Newark, Delaware 19702, United States\nEmail: privacy@clufotech.com\nIndia office and Grievance Officer: [[Name, address, email]]',
           },
         ],
       },
@@ -508,7 +508,7 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
         button: {
           label: 'Email the Privacy Office',
           action: 'contactEmail',
-          href: 'mailto:privacy@maticglobals.com?subject=Privacy%20Enquiry%20-%20Matic%20Global',
+          href: 'mailto:privacy@clufotech.com?subject=Privacy%20Enquiry%20-%20Clufotech%20Pvt%20Ltd',
         },
       },
     ],

@@ -51,13 +51,13 @@ export const whyMaticContent: WhyMaticContent = {
     SHOW_CTA: false,
   },
   header: {
-    title: "Why Matic",
+    title: "Why Clufotech",
     intro:
       "Most growth-stage companies hire separate vendors for technology, compliance and finance, then spend their time keeping them aligned. We work as one team, so your systems, controls and books stay consistent from the start.",
   },
   image: {
     src: "/images/why_matic_strategy.jpg",
-    alt: "Matic Global unified advisory team aligning enterprise technology, compliance, and financial operations",
+    alt: "Clufotech Pvt Ltd unified advisory team aligning enterprise technology, compliance, and financial operations",
     ctaText: "Our Company",
     ctaHref: "/ourcompany",
   },

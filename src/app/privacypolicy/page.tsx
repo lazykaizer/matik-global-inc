@@ -4,10 +4,10 @@ import { PrivacyPolicyContent } from '@/components/privacy/PrivacyPolicyContent'
 import { siteConfig } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Matic Global Solutions',
-  description: 'How Matic Global Solutions Inc. collects, uses and protects personal information, and the choices you have.',
+  title: 'Privacy Policy | Clufotech Pvt Ltd',
+  description: 'How Clufotech Pvt Ltd collects, uses and protects personal information, and the choices you have.',
   keywords: [
-    'Matic Global Privacy Policy',
+    'Clufotech Pvt Ltd Privacy Policy',
     'Data Protection Policy',
     'GDPR compliance',
     'California Privacy Rights',
@@ -15,20 +15,20 @@ export const metadata: Metadata = {
     'Enterprise Data Security',
   ],
   alternates: {
-    canonical: 'https://www.maticglobal.com/privacypolicy',
+    canonical: 'https://www.clufotech.com/privacypolicy',
   },
   openGraph: {
-    title: 'Privacy Policy | Matic Global Solutions',
-    description: 'How Matic Global Solutions Inc. collects, uses and protects personal information, and the choices you have.',
-    url: 'https://www.maticglobal.com/privacypolicy',
+    title: 'Privacy Policy | Clufotech Pvt Ltd',
+    description: 'How Clufotech Pvt Ltd collects, uses and protects personal information, and the choices you have.',
+    url: 'https://www.clufotech.com/privacypolicy',
     siteName: siteConfig.name,
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary',
-    title: 'Privacy Policy | Matic Global Solutions',
-    description: 'How Matic Global Solutions Inc. collects, uses and protects personal information, and the choices you have.',
+    title: 'Privacy Policy | Clufotech Pvt Ltd',
+    description: 'How Clufotech Pvt Ltd collects, uses and protects personal information, and the choices you have.',
   },
   robots: {
     index: true,
@@ -40,13 +40,13 @@ export default function PrivacyPolicyPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: 'Privacy Policy | Matic Global Solutions',
-    description: 'How Matic Global Solutions Inc. collects, uses and protects personal information, and the choices you have.',
-    url: 'https://www.maticglobal.com/privacypolicy',
+    name: 'Privacy Policy | Clufotech Pvt Ltd',
+    description: 'How Clufotech Pvt Ltd collects, uses and protects personal information, and the choices you have.',
+    url: 'https://www.clufotech.com/privacypolicy',
     publisher: {
       '@type': 'Organization',
       name: siteConfig.name,
-      url: 'https://www.maticglobal.com',
+      url: 'https://www.clufotech.com',
     },
   };
 

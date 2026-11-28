@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: siteConfig.name,
     description: "AI-first digital transformation for life sciences, manufacturing, consumer products, financial services and growth-stage SMBs.",
-    url: 'https://www.maticglobal.com',
+    url: 'https://www.clufotech.com',
     siteName: siteConfig.name,
     locale: 'en_US',
     type: 'website',
@@ -39,8 +39,8 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: siteConfig.name,
-    url: 'https://www.maticglobal.com',
-    logo: 'https://www.maticglobal.com/logo.png',
+    url: 'https://www.clufotech.com',
+    logo: 'https://www.clufotech.com/logo.png',
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: siteConfig.contactPhone,

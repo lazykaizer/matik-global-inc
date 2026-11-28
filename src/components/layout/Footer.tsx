@@ -46,12 +46,12 @@ export function Footer() {
 
   return (
     <BeamWordmarkFooter
-      brand="Matic Global Solutions"
-      wordmark="Matic Global Solutions"
+      brand="Clufotech Pvt Ltd"
+      wordmark="Clufotech Pvt Ltd"
       company={siteConfig.name}
       year={year}
       logo={<Logo inverted={true} />}
-      description="Matic Global Solutions brings AI-first technology, ERP execution, and regulatory compliance know-how to high-growth companies navigating complex operational environments."
+      description="Clufotech Pvt Ltd brings AI-first technology, ERP execution, and regulatory compliance know-how to high-growth companies navigating complex operational environments."
       socials={socials}
       columns={columns}
       onLinkClick={handleLinkClick}

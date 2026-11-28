@@ -4,27 +4,27 @@ import { ContactContent } from '@/components/contact/ContactContent';
 import { siteConfig } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'Contact Us | Enterprise Advisory & Career Opportunities | Matic Global Solutions Inc',
+  title: 'Contact Us | Enterprise Advisory & Career Opportunities | Clufotech Pvt Ltd',
   description: "Let's talk. Whether you need an AI-first technology, compliance and finance partner, or want to join our team, you're in the right place.",
   keywords: [
-    'Contact Matic Global Solutions',
+    'Contact Clufotech Pvt Ltd',
     'Enterprise AI Consulting',
     'ERP Advisory Enquiries',
     'Compliance Consultation',
-    'Careers at Matic Global',
+    'Careers at Clufotech Pvt Ltd',
     'Life Sciences Technology Partner',
   ],
   openGraph: {
-    title: 'Contact Us | Matic Global Solutions Inc',
+    title: 'Contact Us | Clufotech Pvt Ltd',
     description: "Let's talk. Enterprise technology partnership or careers in AI, ERP, and compliance.",
-    url: 'https://www.maticglobal.com/contactus',
+    url: 'https://www.clufotech.com/contactus',
     siteName: siteConfig.name,
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Contact Us | Matic Global Solutions Inc',
+    title: 'Contact Us | Clufotech Pvt Ltd',
     description: "Let's talk. Technology partner and career opportunities in AI, ERP, and compliance.",
   },
 };
@@ -47,13 +47,13 @@ export default function ContactUsPage({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
-    name: 'Contact Matic Global Solutions Inc',
+    name: 'Contact Clufotech Pvt Ltd',
     description: 'Direct communications channel for enterprise business inquiries, RFP submissions, and career applications.',
-    url: 'https://www.maticglobal.com/contactus',
+    url: 'https://www.clufotech.com/contactus',
     mainEntity: {
       '@type': 'Organization',
       name: siteConfig.name,
-      url: 'https://www.maticglobal.com',
+      url: 'https://www.clufotech.com',
       contactPoint: [
         {
           '@type': 'ContactPoint',
@@ -64,7 +64,7 @@ export default function ContactUsPage({
         {
           '@type': 'ContactPoint',
           contactType: 'talent and recruitment',
-          email: 'careers@maticglobal.com',
+          email: 'careers@clufotech.com',
         },
       ],
     },

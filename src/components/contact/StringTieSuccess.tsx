@@ -441,7 +441,7 @@ export function StringTieSuccess({
   const paper = "#ffffff"
   const ink = "#070F22"
   const bodyInk = "#eef0f3"
-  const accent = "#22d3ee" // Matic Ice Cyan / Blue
+  const accent = "#22d3ee" // Clufotech Ice Cyan / Blue
   const cord = "#38bdf8"   // Bright Cyan Cord
   const fontDisplay = "'Space Grotesk', system-ui, -apple-system, sans-serif"
   const fontSans = "'Inter', system-ui, -apple-system, sans-serif"
@@ -770,7 +770,7 @@ export function StringTieSuccess({
           <div ref={flapRef} className="stt-flap">
             <div className="stt-meta">
               <span className="font-mono text-[11px] sm:text-xs font-semibold tracking-wider text-slate-800 uppercase">
-                Matic Global Solutions Inc
+                Clufotech Pvt Ltd
               </span>
               <span className="font-mono text-[11px] sm:text-xs font-bold tracking-widest text-cyan-600 uppercase">
                 Confirmation

@@ -15,19 +15,19 @@ export const metadata: Metadata = {
     'JD Edwards EnterpriseOne',
     'Microsoft Dynamics 365',
     'Zero Handoff ERP',
-    'Matic Global Solutions'
+    'Clufotech Pvt Ltd'
   ],
   openGraph: {
-    title: 'ERP Solutions | Matic Global Solutions Inc',
+    title: 'ERP Solutions | Clufotech Pvt Ltd',
     description: 'Choose the right ERP. Get it live without handoff gaps. Advisory, execution, and continuous support across tier-1 platforms.',
-    url: 'https://www.maticglobal.com/erp',
+    url: 'https://www.clufotech.com/erp',
     siteName: siteConfig.name,
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ERP Solutions | Matic Global Solutions Inc',
+    title: 'ERP Solutions | Clufotech Pvt Ltd',
     description: 'Choose the right ERP. Get it live without handoff gaps.',
   }
 };
@@ -40,7 +40,7 @@ export default function ERPPage() {
     provider: {
       '@type': 'Organization',
       name: siteConfig.name,
-      url: 'https://www.maticglobal.com'
+      url: 'https://www.clufotech.com'
     },
     areaServed: 'Global',
     description: 'Strategic consulting, agile implementation, cloud migration, and managed services for Oracle NetSuite, SAP S/4HANA, Infor, IBM Maximo, JDE, and Microsoft Dynamics 365.',

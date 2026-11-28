@@ -319,7 +319,7 @@ const Arrow = () => (
 const useIsomorphicLayoutEffect = typeof window !== "undefined" ? React.useLayoutEffect : React.useEffect
 
 export default function BeamWordmarkFooter({
-  brand = "Matic Global Solutions",
+  brand = "Clufotech Pvt Ltd",
   wordmark,
   company,
   year = new Date().getFullYear(),

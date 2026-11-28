@@ -3,7 +3,7 @@
 /**
  * Interactive Liquid Particle Sculpture
  * WebGL2 GPGPU particle simulation
- * Adapted for Matic Global enterprise application hero
+ * Adapted for Clufotech Pvt Ltd enterprise application hero
  */
 
 import * as React from "react"

@@ -63,7 +63,7 @@ export function HeroParallax() {
 
           {/* Subtext - Crisp font size and line height on mobile */}
           <p className="text-[14px] sm:text-lg lg:text-[18px] text-slate-100/95 leading-[1.6] sm:leading-relaxed max-w-2xl font-inter mb-6 sm:mb-9 drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)]">
-            Matic Global Solutions brings AI, ERP, application development, compliance and finance support to life sciences and other regulated companies, so you can grow without building a full IT and compliance department first.
+            Clufotech Pvt Ltd brings AI, ERP, application development, compliance and finance support to life sciences and other regulated companies, so you can grow without building a full IT and compliance department first.
           </p>
 
           {/* Action Buttons - Compact 2-column grid on mobile, desktop untouched */}

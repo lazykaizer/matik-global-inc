@@ -202,7 +202,7 @@ export function BusinessEnquiryForm({
 
       if (res.ok && json.success) {
         const firstName = formData.fullName.split(' ')[0] || formData.fullName;
-        onSuccess(json.referenceId || 'MGS-BIZ-OK', firstName);
+        onSuccess(json.referenceId || 'CPL-BIZ-OK', firstName);
       } else {
         setErrorSummary(
           json.error || `Something went wrong. Please try again or email us directly at ${CONTACT_CONSTANTS.placeholders.email}.`
@@ -563,7 +563,7 @@ export function BusinessEnquiryForm({
               <Link href="/privacypolicy" className="text-ice-cyan underline hover:text-white transition-colors">
                 Privacy Policy
               </Link>{' '}
-              and consent to Matic Global Solutions contacting me about my enquiry.*
+              and consent to Clufotech Pvt Ltd contacting me about my enquiry.*
             </span>
           </label>
           {errors.consent && (

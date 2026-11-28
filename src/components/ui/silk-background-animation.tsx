@@ -97,7 +97,7 @@ export const Component = ({
 
           let r: number, g: number, b: number;
           if (colorTheme === 'blue') {
-            // Matic Diamond Blue silk cubes
+            // Clufotech Diamond Blue silk cubes
             r = Math.floor(18 + 43 * intensity);
             g = Math.floor(65 + 130 * intensity);
             b = Math.floor(140 + 115 * intensity);

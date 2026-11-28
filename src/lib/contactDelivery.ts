@@ -77,15 +77,15 @@ export interface AssessmentSubmissionPayload {
 }
 
 export function generateReferenceId(type: string): string {
-  let prefix = 'MGS-LEAD';
-  if (type === 'business') prefix = 'MGS-BIZ';
-  else if (type === 'careers') prefix = 'MGS-CAR';
-  else if (type === 'aiml') prefix = 'MGS-AIML';
-  else if (type === 'erp') prefix = 'MGS-ERP';
-  else if (type === 'applications' || type === 'appdev') prefix = 'MGS-APP';
-  else if (type === 'compliance') prefix = 'MGS-CMP';
-  else if (type === 'accountingtax' || type === 'acctax') prefix = 'MGS-FIN';
-  else if (type === 'assessment') prefix = 'MGS-ASSESS';
+  let prefix = 'CPL-LEAD';
+  if (type === 'business') prefix = 'CPL-BIZ';
+  else if (type === 'careers') prefix = 'CPL-CAR';
+  else if (type === 'aiml') prefix = 'CPL-AIML';
+  else if (type === 'erp') prefix = 'CPL-ERP';
+  else if (type === 'applications' || type === 'appdev') prefix = 'CPL-APP';
+  else if (type === 'compliance') prefix = 'CPL-CMP';
+  else if (type === 'accountingtax' || type === 'acctax') prefix = 'CPL-FIN';
+  else if (type === 'assessment') prefix = 'CPL-ASSESS';
 
   const random = Math.random().toString(36).substring(2, 8).toUpperCase();
   const timestamp = Date.now().toString(36).substring(3, 7).toUpperCase();
@@ -143,7 +143,7 @@ export async function sendNotificationEmail(
 ): Promise<{ success: boolean; error?: string }> {
   const contactToEmail = process.env.CONTACT_TO_EMAIL || 'kaizer400051@gmail.com';
   const careersToEmail = process.env.CAREERS_TO_EMAIL || 'kaizer400051@gmail.com';
-  const fromEmail = process.env.FROM_EMAIL || 'Matic Global <onboarding@resend.dev>';
+  const fromEmail = process.env.FROM_EMAIL || 'Clufotech Pvt Ltd <onboarding@resend.dev>';
 
   let targetInbox = contactToEmail;
   let subject = '';
@@ -207,7 +207,7 @@ export async function sendNotificationEmail(
 <body>
   <div class="container">
     <div class="header">
-      <h1>Matic Global Solutions</h1>
+      <h1>Clufotech Pvt Ltd</h1>
       <p>New Business Lead / Project Inquiry</p>
     </div>
     <div class="body">
@@ -230,7 +230,7 @@ export async function sendNotificationEmail(
       ${payload.attachment ? `<p style="font-size: 13px; color: #0284c7; font-weight: 600;">📎 Attached RFP / Brief: ${payload.attachment.filename} (${Math.round(payload.attachment.sizeBytes / 1024)} KB)</p>` : ''}
     </div>
     <div class="footer">
-      Sent from Matic Global Contact System • Reply directly to this email to reach the client.
+      Sent from Clufotech Pvt Ltd Contact System • Reply directly to this email to reach the client.
     </div>
   </div>
 </body>
@@ -286,7 +286,7 @@ export async function sendNotificationEmail(
 <body>
   <div class="container">
     <div class="header">
-      <h1>Matic Global Solutions</h1>
+      <h1>Clufotech Pvt Ltd</h1>
       <p>New Career Application / Talent Submission</p>
     </div>
     <div class="body">
@@ -313,13 +313,13 @@ export async function sendNotificationEmail(
         <div class="message-box">${payload.coverLetterText}</div>
       ` : ''}
       ${payload.whyMatic ? `
-        <h3 style="font-size: 14px; margin-bottom: 8px; color: #0f172a;">Why Matic:</h3>
+        <h3 style="font-size: 14px; margin-bottom: 8px; color: #0f172a;">Why Clufotech:</h3>
         <div class="message-box">${payload.whyMatic}</div>
       ` : ''}
       ${payload.resumeFile ? `<p style="font-size: 13px; color: #059669; font-weight: 600;">📎 Resume Attached: ${payload.resumeFile.filename} (${Math.round(payload.resumeFile.sizeBytes / 1024)} KB)</p>` : ''}
     </div>
     <div class="footer">
-      Sent from Matic Global Careers System • Reply directly to this email to reach the applicant.
+      Sent from Clufotech Pvt Ltd Careers System • Reply directly to this email to reach the applicant.
     </div>
   </div>
 </body>
@@ -355,7 +355,7 @@ export async function sendNotificationEmail(
 <body>
   <div class="container">
     <div class="header">
-      <h1>Matic Global Solutions</h1>
+      <h1>Clufotech Pvt Ltd</h1>
       <p>Assessment Booking & Diagnostic Submission</p>
     </div>
     <div class="body">
@@ -371,7 +371,7 @@ export async function sendNotificationEmail(
       </table>
     </div>
     <div class="footer">
-      Sent from Matic Global Solutions Assessment Diagnostic Engine • Reply to reach the lead.
+      Sent from Clufotech Pvt Ltd Assessment Diagnostic Engine • Reply to reach the lead.
     </div>
   </div>
 </body>
@@ -414,12 +414,12 @@ export async function sendAutoReplyEmail(
   if (!resend) return { success: true };
 
   const firstName = fullName.split(' ')[0] || 'there';
-  const fromEmail = process.env.FROM_EMAIL || 'Matic Global <onboarding@resend.dev>';
+  const fromEmail = process.env.FROM_EMAIL || 'Clufotech Pvt Ltd <onboarding@resend.dev>';
   const subject = type === 'business'
-    ? `We've received your inquiry — Matic Global Solutions [Ref: ${referenceId}]`
+    ? `We've received your inquiry — Clufotech Pvt Ltd [Ref: ${referenceId}]`
     : type === 'careers'
-    ? `Application received — Matic Global Solutions [Ref: ${referenceId}]`
-    : `Assessment request received: ${serviceTitle || 'Diagnostic'} — Matic Global Solutions [Ref: ${referenceId}]`;
+    ? `Application received — Clufotech Pvt Ltd [Ref: ${referenceId}]`
+    : `Assessment request received: ${serviceTitle || 'Diagnostic'} — Clufotech Pvt Ltd [Ref: ${referenceId}]`;
 
   const isBusiness = type === 'business';
   const isAssessment = type === 'assessment';
@@ -442,7 +442,7 @@ export async function sendAutoReplyEmail(
           <tr>
             <td style="background: linear-gradient(135deg, #070e1d 0%, #0d1e3d 100%); padding: 36px 32px; border-bottom: 2px solid #1988EB;">
               <h1 style="color: #ffffff; font-size: 22px; font-weight: 700; margin: 0 0 6px 0; letter-spacing: -0.3px;">
-                Matic Global <span style="color: #7FD6FF;">Solutions</span>
+                Clufotech <span style="color: #7FD6FF;">Pvt Ltd</span>
               </h1>
               <p style="color: #91A3C4; font-size: 13px; margin: 0; font-weight: 400;">
                 Enterprise Digital Transformation, AI & Hyperscaler Systems
@@ -460,10 +460,10 @@ export async function sendAutoReplyEmail(
               <p style="font-size: 15px; line-height: 1.6; color: #475569; margin: 0 0 24px 0;">
                 ${
                   isAssessment
-                    ? `Thank you for booking an assessment for <strong>${serviceTitle || 'our service stream'}</strong> with <strong>Matic Global Solutions</strong>. We have received your diagnostic submission and our senior practice architects are reviewing your requirements.`
+                    ? `Thank you for booking an assessment for <strong>${serviceTitle || 'our service stream'}</strong> with <strong>Clufotech Pvt Ltd</strong>. We have received your diagnostic submission and our senior practice architects are reviewing your requirements.`
                     : isBusiness
-                    ? 'Thank you for contacting <strong>Matic Global Solutions</strong>. We have successfully received your project inquiry and requirements.'
-                    : 'Thank you for your interest in joining <strong>Matic Global Solutions</strong>. We have received your application materials and resume.'
+                    ? 'Thank you for contacting <strong>Clufotech Pvt Ltd</strong>. We have successfully received your project inquiry and requirements.'
+                    : 'Thank you for your interest in joining <strong>Clufotech Pvt Ltd</strong>. We have received your application materials and resume.'
                 }
               </p>
 
@@ -531,7 +531,7 @@ export async function sendAutoReplyEmail(
               </table>
 
               <p style="font-size: 14px; color: #64748b; line-height: 1.5; margin: 0 0 6px 0;">
-                If you have immediate questions, simply reply directly to this email or write to us at <a href="mailto:info@maticglobal.com" style="color: #0284c7; text-decoration: none; font-weight: 600;">info@maticglobal.com</a>.
+                If you have immediate questions, simply reply directly to this email or write to us at <a href="mailto:info@clufotech.com" style="color: #0284c7; text-decoration: none; font-weight: 600;">info@clufotech.com</a>.
               </p>
 
               <div style="margin-top: 24px; padding-top: 18px; border-top: 1px solid #f1f5f9;">
@@ -539,7 +539,7 @@ export async function sendAutoReplyEmail(
                   Warm regards,
                 </p>
                 <p style="margin: 2px 0 0 0; font-size: 13px; color: #64748b;">
-                  The Matic Global Solutions Team
+                  The Clufotech Pvt Ltd Team
                 </p>
               </div>
             </td>
@@ -549,7 +549,7 @@ export async function sendAutoReplyEmail(
           <tr>
             <td style="background-color: #f8fafc; padding: 20px 32px; border-top: 1px solid #e2e8f0; text-align: center;">
               <p style="margin: 0; font-size: 12px; color: #94a3b8; line-height: 1.6;">
-                © ${new Date().getFullYear()} Matic Global Solutions Inc. All rights reserved.<br/>
+                © ${new Date().getFullYear()} Clufotech Pvt Ltd. All rights reserved.<br/>
                 Enterprise AI, Cloud & ERP Advisory Services
               </p>
             </td>

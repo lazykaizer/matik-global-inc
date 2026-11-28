@@ -394,7 +394,7 @@ export function WorkWithUsForm({
 
       if (res.ok && json.success) {
         const firstName = formData.fullName.split(' ')[0] || formData.fullName;
-        onSuccess(json.referenceId || 'MGS-CAR-OK', firstName);
+        onSuccess(json.referenceId || 'CPL-CAR-OK', firstName);
       } else {
         setErrorSummary(
           json.error || `Something went wrong. Please try again or email us at ${CONTACT_CONSTANTS.placeholders.careersEmail}.`
@@ -458,7 +458,7 @@ export function WorkWithUsForm({
               Step 1: About you
             </h3>
             <p className="text-xs text-muted-text">
-              Tell us how you would like to work with Matic Global Solutions.
+              Tell us how you would like to work with Clufotech Pvt Ltd.
             </p>
           </div>
 
@@ -1114,7 +1114,7 @@ export function WorkWithUsForm({
             </FormField>
           </div>
 
-          {/* Why Matic */}
+          {/* Why Clufotech */}
           <FormField
             id="whyMatic"
             label="Why do you want to work with us?"
@@ -1146,7 +1146,7 @@ export function WorkWithUsForm({
                 <Link href="/privacypolicy" className="text-ice-cyan underline hover:text-white transition-colors">
                   Privacy Policy
                 </Link>{' '}
-                and consent to Matic Global Solutions storing and processing my application data to consider me for roles.*
+                and consent to Clufotech Pvt Ltd storing and processing my application data to consider me for roles.*
               </span>
             </label>
             {errors.consent && (

@@ -63,7 +63,7 @@ export function CareersInfoCard({ isMobile = false }: CareersInfoCardProps) {
         </div>
       </motion.div>
 
-      {/* Card 1: Why Matic */}
+      {/* Card 1: Why Clufotech */}
       <motion.div
         initial={shouldReduceMotion || isMobile ? false : { opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
@@ -73,7 +73,7 @@ export function CareersInfoCard({ isMobile = false }: CareersInfoCardProps) {
         <div className="absolute top-0 right-0 w-32 h-32 bg-diamond-blue/10 rounded-full blur-2xl pointer-events-none"></div>
         <div className="flex items-center gap-2 text-ice-cyan">
           <Target className="w-4 h-4" />
-          <span className="text-xs font-mono uppercase tracking-wider font-bold">Why Matic</span>
+          <span className="text-xs font-mono uppercase tracking-wider font-bold">Why Clufotech</span>
         </div>
 
         <ul className="flex flex-col gap-3 text-xs sm:text-sm text-surface-text">

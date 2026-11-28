@@ -1,4 +1,4 @@
-# Matic Global Solutions Inc - Corporate Website
+# Clufotech Pvt Ltd - Corporate Website
 
 A production-ready, fully responsive multi-page corporate website for an AI-first IT and consulting firm. Built with Next.js (App Router), TypeScript, and Tailwind CSS.
 
@@ -48,8 +48,8 @@ The site uses a single source of truth for branding data and design tokens.
 ### Changing Text, Name, and Services
 Open `src/config/site.ts`. Here you can easily change:
 - `name` (Brand Name)
-- `shortName` (e.g. MATIC)
-- `tagline` (e.g. GLOBAL SOLUTIONS INC)
+- `shortName` (e.g. CLUFOTECH)
+- `tagline` (e.g. PVT LTD)
 - `contactEmail` and `contactPhone`
 - `socialLinks`
 - `services` (Changing these updates the navigation dropdown, the footer, and the contact form select dropdown automatically!)
